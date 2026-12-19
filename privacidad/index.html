@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Llamadario: política de privacidad</title>
+<style>
+  :root { --fondo:#0B6E63; --ficha:#EEF5F4; --acento:#C05621; --tinta:#031F1C; --suave:#6D7D7B; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#0E1418; --ficha:#021412; --acento:#D48C68; --tinta:#E8EEF2; --suave:#9AAAB8; } }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font:17px/1.6 -apple-system, system-ui, sans-serif; }
+  main { max-width:680px; margin:32px auto; padding:0 16px; }
+  .ficha { background:var(--ficha); border-radius:10px; padding:24px 24px 32px; }
+  h1 { font:600 28px/1.2 -apple-system, system-ui, sans-serif; margin:0 0 12px; padding-bottom:12px; border-bottom:2px solid var(--acento); letter-spacing:-.02em; }
+  h2 { font:600 19px/1.3 -apple-system, system-ui, sans-serif; margin:28px 0 6px; }
+  p, li { margin:0 0 10px; }
+  .meta { color:var(--suave); font-size:15px; }
+  a { color:var(--acento); }
+</style>
+</head>
+<body>
+<main>
+<div class="ficha">
+<h1>Política de privacidad de Llamadario</h1>
+<p class="meta">Vigente desde el 19 de diciembre de 2026.</p>
+<p>Registro de llamadas con grabación, transcripción y próximos pasos. Todo queda en tu iPhone. Esta política explica qué pasa con tu información.</p>
+<h2>Lo esencial</h2>
+<ul>
+<li>Las llamadas, las grabaciones y las transcripciones se guardan solo en tu iPhone (SwiftData y la carpeta privada de la app).</li>
+<li>La transcripción usa el reconocimiento de voz en el dispositivo (SFSpeechRecognizer con requiresOnDeviceRecognition). El audio no se envía a servidores de Apple ni nuestros.</li>
+<li>No hay cuentas, analítica, publicidad ni SDK de terceros.</li>
+<li>Llamadario no lee tu historial de Llamadas ni graba tus llamadas por su cuenta: iOS no lo permite. Tú importas la grabación que hace iOS 18 o grabas una nota de voz.</li>
+<li>La suscripción Llamadario Pro la procesa Apple con StoreKit; la app nunca ve tu medio de pago.</li>
+<li>El exportar CSV y la tarjeta para compartir solo salen del teléfono cuando tú lo pides.</li>
+<li><strong>No hay cuentas.</strong> No pedimos correo, nombre ni teléfono para usar la app.</li>
+<li><strong>No hay analítica, publicidad ni SDK de terceros.</strong></li>
+</ul>
+<h2>Permisos</h2>
+<p>Llamadario pide micrófono solo para grabar notas de voz y reconocimiento de voz para transcribir en el dispositivo. Para elegir un contacto usa el selector del sistema (no accede a toda tu agenda). Para importar audio usa el selector de Archivos. Los recordatorios son notificaciones locales opcionales que activas tú.</p>
+<h2>Compras</h2>
+<p>La suscripción Pro la procesa Apple con el sistema de compras del App Store. La app solo recibe si la suscripción está activa; nunca ve tu medio de pago ni tus datos de facturación.</p>
+<h2>Menores</h2>
+<p>Es una herramienta de trabajo y no está dirigida a menores de 13 años. No recolecta datos de nadie.</p>
+<h2>Cambios</h2>
+<p>Si una versión futura empieza a enviar algún dato fuera del iPhone, esta política se actualizará antes y la app lo pedirá de forma explícita.</p>
+<h2>Contacto</h2>
+<p><a href="https://github.com/luishueicha/llamadario/issues">github.com/luishueicha/llamadario/issues</a></p>
+</div>
+</main>
+</body>
+</html>
